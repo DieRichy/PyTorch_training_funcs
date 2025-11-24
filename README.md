@@ -1,4 +1,4 @@
-# 05. PyTorch Going Modular
+# PyTorch Going Modular
 
 The main goal of section [05. PyTorch Going Modular](https://www.learnpytorch.io/05_pytorch_going_modular/) is to: **turn useful notebook code cells into reusable Python scripts (`.py` files)**.
 
